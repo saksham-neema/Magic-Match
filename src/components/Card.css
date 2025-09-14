@@ -1,0 +1,39 @@
+/* src/components/Card.css */
+.card {
+  margin: 5px;
+  position: relative; /* For the flip effect */
+  width: 100px; /* Adjust as needed */
+  height: 100px; /* Adjust as needed */
+}
+
+.card .front {
+  transform: rotateY(90deg);
+  transition: all ease-in 0.2s;
+  position: absolute;
+}
+
+.card .back {
+  transition: all ease-in 0.2s;
+  transition-delay: 0.2s;
+  position: absolute;
+}
+
+/* Flipped state */
+.card .flipped .front {
+  transform: rotateY(0deg);
+  transition-delay: 0.2s;
+}
+
+.card .flipped .back {
+  transform: rotateY(90deg);
+  transition-delay: 0s;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
